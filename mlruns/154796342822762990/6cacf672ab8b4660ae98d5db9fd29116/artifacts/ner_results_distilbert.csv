@@ -1,0 +1,45 @@
+text,entity_group
+El,PER
+##on Musk,PER
+Te,ORG
+##sla,ORG
+Space,ORG
+##X,ORG
+California,LOC
+The,ORG
+United Nations,ORG
+New York City,LOC
+W,MISC
+##WI,MISC
+##I,MISC
+Apple Inc.,ORG
+Steve Jobs,PER
+Steve Wozniak,PER
+Cup,LOC
+##ert,LOC
+##ino,LOC
+E,LOC
+##iff,LOC
+##el Tower,LOC
+Paris,LOC
+France,LOC
+Microsoft,ORG
+Bill Gates,PER
+Red,LOC
+##mond,LOC
+Washington,LOC
+Barack Obama,PER
+United States,LOC
+Chicago,LOC
+Google,ORG
+Larry Page,PER
+Sergey Brin,PER
+Stanford University,ORG
+Amazon River,LOC
+South America,LOC
+Brazil,LOC
+Peru,LOC
+Tokyo,LOC
+Japan,LOC
+World Health Organization,ORG
+Geneva,LOC

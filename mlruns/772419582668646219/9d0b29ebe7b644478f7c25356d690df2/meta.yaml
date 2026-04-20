@@ -1,0 +1,14 @@
+artifact_uri: file:d:/AAI/Python files/assets/8/mlruns/772419582668646219/9d0b29ebe7b644478f7c25356d690df2/artifacts
+end_time: 1776687083141
+entry_point_name: ''
+experiment_id: '772419582668646219'
+lifecycle_stage: active
+run_id: 9d0b29ebe7b644478f7c25356d690df2
+run_name: gpt2-low-temp
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776686971170
+status: 3
+tags: []
+user_id: MDO

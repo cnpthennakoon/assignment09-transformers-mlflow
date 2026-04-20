@@ -1,0 +1,36 @@
+text,entity_group,paragraph
+El,PER,"Elon Musk is the CEO of Tesla and SpaceX, headquartered in California."
+##on Musk,PER,"Elon Musk is the CEO of Tesla and SpaceX, headquartered in California."
+Tesla and,ORG,"Elon Musk is the CEO of Tesla and SpaceX, headquartered in California."
+SpaceX,ORG,"Elon Musk is the CEO of Tesla and SpaceX, headquartered in California."
+California,LOC,"Elon Musk is the CEO of Tesla and SpaceX, headquartered in California."
+United Nations,ORG,The United Nations is located in New York City and was founded after WWII.
+New York City,LOC,The United Nations is located in New York City and was founded after WWII.
+W,MISC,The United Nations is located in New York City and was founded after WWII.
+Apple Inc,ORG,Apple Inc. was started by Steve Jobs and Steve Wozniak in a garage in Cupertino.
+Steve Jobs,PER,Apple Inc. was started by Steve Jobs and Steve Wozniak in a garage in Cupertino.
+Steve Wozniak,PER,Apple Inc. was started by Steve Jobs and Steve Wozniak in a garage in Cupertino.
+Cupertino,LOC,Apple Inc. was started by Steve Jobs and Steve Wozniak in a garage in Cupertino.
+Eiff,LOC,The Eiffel Tower in Paris is one of the most visited landmarks in France.
+##el Tower,LOC,The Eiffel Tower in Paris is one of the most visited landmarks in France.
+Paris,LOC,The Eiffel Tower in Paris is one of the most visited landmarks in France.
+France,LOC,The Eiffel Tower in Paris is one of the most visited landmarks in France.
+Microsoft,ORG,"Microsoft, founded by Bill Gates, has a massive campus in Redmond, Washington."
+Bill Gates,PER,"Microsoft, founded by Bill Gates, has a massive campus in Redmond, Washington."
+Redmond,LOC,"Microsoft, founded by Bill Gates, has a massive campus in Redmond, Washington."
+Washington,LOC,"Microsoft, founded by Bill Gates, has a massive campus in Redmond, Washington."
+Barack Obama,PER,Barack Obama was the 44th President of the United States and lived in Chicago.
+United States,LOC,Barack Obama was the 44th President of the United States and lived in Chicago.
+Chicago,LOC,Barack Obama was the 44th President of the United States and lived in Chicago.
+Google,ORG,Google was created by Larry Page and Sergey Brin at Stanford University.
+Larry Page,PER,Google was created by Larry Page and Sergey Brin at Stanford University.
+Sergey Brin,PER,Google was created by Larry Page and Sergey Brin at Stanford University.
+Stanford University,ORG,Google was created by Larry Page and Sergey Brin at Stanford University.
+Amazon River,LOC,"The Amazon River flows through South America, crossing Brazil and Peru."
+South America,LOC,"The Amazon River flows through South America, crossing Brazil and Peru."
+Brazil,LOC,"The Amazon River flows through South America, crossing Brazil and Peru."
+Peru,LOC,"The Amazon River flows through South America, crossing Brazil and Peru."
+Tokyo,LOC,Tokyo is the capital of Japan and is known for its incredible technology hub.
+Japan,LOC,Tokyo is the capital of Japan and is known for its incredible technology hub.
+World Health Organization,ORG,The World Health Organization is currently working on global health initiatives in Geneva.
+Geneva,LOC,The World Health Organization is currently working on global health initiatives in Geneva.

@@ -1,0 +1,14 @@
+artifact_uri: file:d:/AAI/Python files/assets/8/mlruns/216914489538239371/9960b85bca2047be8ea218b8d631fbe0/artifacts
+end_time: 1776679155583
+entry_point_name: ''
+experiment_id: '216914489538239371'
+lifecycle_stage: active
+run_id: 9960b85bca2047be8ea218b8d631fbe0
+run_name: distilbert-run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776679155488
+status: 3
+tags: []
+user_id: MDO

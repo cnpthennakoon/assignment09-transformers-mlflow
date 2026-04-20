@@ -1,0 +1,14 @@
+artifact_uri: file:d:/AAI/Python files/assets/8/mlruns/154796342822762990/cb08faefa70b4376a82b12bf3d0c69d9/artifacts
+end_time: 1776679391482
+entry_point_name: ''
+experiment_id: '154796342822762990'
+lifecycle_stage: active
+run_id: cb08faefa70b4376a82b12bf3d0c69d9
+run_name: bert-ner-run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776679391371
+status: 3
+tags: []
+user_id: MDO

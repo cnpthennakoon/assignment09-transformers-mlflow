@@ -1,0 +1,21 @@
+sentence,true_label,predicted_label
+I love this product!,POSITIVE,POSITIVE
+This is the worst experience ever.,NEGATIVE,NEGATIVE
+Absolutely fantastic service.,POSITIVE,POSITIVE
+I am very disappointed.,NEGATIVE,NEGATIVE
+The movie was great.,POSITIVE,POSITIVE
+The food was terrible.,NEGATIVE,NEGATIVE
+I feel amazing today.,POSITIVE,POSITIVE
+This is not good.,NEGATIVE,NEGATIVE
+Highly recommend it!,POSITIVE,POSITIVE
+I will never buy this again.,NEGATIVE,NEGATIVE
+The quality is excellent.,POSITIVE,POSITIVE
+Very bad customer support.,NEGATIVE,NEGATIVE
+I enjoyed every moment.,POSITIVE,POSITIVE
+Waste of money.,NEGATIVE,NEGATIVE
+Super happy with the results.,POSITIVE,POSITIVE
+It broke after one day.,NEGATIVE,NEGATIVE
+Best purchase ever!,POSITIVE,POSITIVE
+Not worth it.,NEGATIVE,NEGATIVE
+I am satisfied.,POSITIVE,POSITIVE
+Completely useless product.,NEGATIVE,NEGATIVE

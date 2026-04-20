@@ -1,0 +1,14 @@
+artifact_uri: file:d:/AAI/Python files/assets/8/mlruns/216914489538239371/4ee2b074f33b409ab81409baa9cf753c/artifacts
+end_time: 1776679173940
+entry_point_name: ''
+experiment_id: '216914489538239371'
+lifecycle_stage: active
+run_id: 4ee2b074f33b409ab81409baa9cf753c
+run_name: roberta-run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776679173879
+status: 3
+tags: []
+user_id: MDO
